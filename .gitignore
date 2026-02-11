@@ -1,0 +1,4 @@
+Stutter-Detection-Frontend-main/node_modules/
+Stutter-detection-backend-main/__pycache__/
+*.pyc
+.DS_Store
